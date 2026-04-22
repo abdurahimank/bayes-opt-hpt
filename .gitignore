@@ -1,0 +1,50 @@
+# Data - downloaded automatically, never commit
+data/
+
+# Experiment results - large files, use DVC or share separately
+experiments/results/
+experiments/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# PyCharm / IDE
+.idea/
+*.iml
+.vscode/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+report/latex/*.pdf
+slides/latex/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / API keys (good habit)
+.env
+*.key
